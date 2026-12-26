@@ -226,6 +226,7 @@ options:
 * 0.0.1, initial release, 2026-05-17.
 * 0.0.2, public release, 2026-09-21.
 * 0.0.3, HAL search API instead of OAI-PMH, 2026-09-22.
+* 0.0.4, some fixes, 2026-09-26.
 
 
 ## List of Bots
